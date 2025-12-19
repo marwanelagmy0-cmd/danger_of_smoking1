@@ -1,0 +1,24 @@
+.title-box {
+  background-color: #ffffff; /* خلفية خفيفة */
+  padding: 10px;
+  text-align: right;
+  border-right: 4px solid #0d924b; /* الخط الجانبي على اليمين */
+  font-weight: bold;
+  font-size: 16px;
+  width: fit-content;
+  direction: rtl; /* ضروري للنص العربي */
+}
+
+span {
+    font-size: xx-large;
+}
+
+p {
+    font-size: x-large;
+}
+body {
+    width: 70%;
+}
+ul,ol {
+    font-size: x-large;
+}
